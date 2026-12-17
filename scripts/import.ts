@@ -19,9 +19,10 @@ const SOURCE_DIR = join(ROOT_DIR, 'source');
 
 /**
  * STEPBible-Data commit hash for reproducible imports.
+ * The shipped data/*.json was generated from this commit.
  * Update this (and re-run `npm run import`) to upgrade to newer data.
  */
-const STEPBIBLE_COMMIT = 'master';
+const STEPBIBLE_COMMIT = 'aca7d691414e00b0d669157d98bfd68195e64e1e';
 
 const SOURCE_FILENAME =
   'TIPNR - Translators Individualised Proper Names with all References - STEPBible.org CC BY.txt';

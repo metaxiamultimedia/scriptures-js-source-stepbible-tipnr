@@ -1,7 +1,5 @@
 # @metaxia/scriptures-source-stepbible-tipnr
 
-It is a data source for [GematriaBible.com](https://gematriabible.com) — an interlinear Bible with gematria values and Strong's numbers.
-
 Biblical **proper nouns** — people, places, and other named entities — from
 [STEPBible](https://www.stepbible.org/)'s **TIPNR** dataset (Translators
 Individualised Proper Names with all References), packaged for use with
@@ -91,7 +89,7 @@ The bundled data lives in `data/`:
 ## Building / refreshing the data from source
 
 The data snapshot is bundled with the package so it works offline. To re-import
-the latest upstream data:
+it from the pinned upstream commit:
 
 ```bash
 npm run import   # downloads TIPNR from github.com/STEPBible, writes data/*.json
@@ -99,8 +97,9 @@ npm run build
 npm test
 ```
 
-`scripts/import.ts` holds the upstream reference (`STEPBIBLE_COMMIT`); pin it to a
-specific commit for a reproducible import, or leave it at `master` for the latest.
+`scripts/import.ts` pins the upstream STEPBible-Data commit (`STEPBIBLE_COMMIT`,
+currently `aca7d691414e00b0d669157d98bfd68195e64e1e`, the commit the shipped
+`data/*.json` was generated from).
 
 > **Note on the AI-generated descriptions.** Per STEPBible, the `descriptions`
 > (briefest / brief / short / article) were adapted from output produced by
@@ -112,7 +111,7 @@ specific commit for a reproducible import, or leave it at `master` for the lates
 This package is **dual-licensed**:
 
 - **Code:** MIT
-- **Data:** **CC BY 4.0** — the proper-nouns data is not relicensed.
+- **Data:** **CC BY 4.0**
 
 The data is from **STEP Bible** (<https://www.stepbible.org>), based on work at
 **Tyndale House, Cambridge**, licensed under
